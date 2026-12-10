@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "sequence": 17,
+  "sequence": 18,
   "releases": {
     "0.7.10": {
       "published": "2026-11-24T13:39:38Z",
@@ -156,6 +156,19 @@
         "darwin-arm64": {
           "url": "https://github.com/riptides-packages/daemon/releases/download/v0.7.21/periscopesd_0.7.21_darwin_arm64.tar.gz",
           "sha256": "81258a93b79ed3a46d2a6628c0f8fd7062f4244b5680e53752c51af354dbe58d"
+        }
+      }
+    },
+    "0.7.22": {
+      "published": "2026-12-10T13:56:17Z",
+      "downloads": {
+        "darwin-amd64": {
+          "url": "https://github.com/riptides-packages/daemon/releases/download/v0.7.22/periscopesd_0.7.22_darwin_amd64.tar.gz",
+          "sha256": "7e6611012fdf70469d993425e0b279f5ed522940f902feddb2ecdf4de768225e"
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/riptides-packages/daemon/releases/download/v0.7.22/periscopesd_0.7.22_darwin_arm64.tar.gz",
+          "sha256": "eed607f8126b0128ea65d8286fd1202878aa1ee2bc2f2eb9643cc08a65e1f146"
         }
       }
     },
